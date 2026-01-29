@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ListCity</string>
+    <string name="add_city">ADD CITY</string>
+    <string name="delete_city">DELETE CITY</string>
+    <string name="confirm">CONFIRM</string>
+    <string name="hint_city_name">City name</string>
+</resources>
